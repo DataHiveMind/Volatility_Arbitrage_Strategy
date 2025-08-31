@@ -1,0 +1,30 @@
+# Core data science stack
+pandas
+numpy 
+
+# Machine Learning and Tracking
+scikit-learn
+mlflow
+
+# Finance Data
+yfinance
+
+# Jupyter Notebook support
+notebook 
+ipython 
+
+# Visualization
+matplotlib
+seaborn 
+
+# Mathematics Libraries
+scipy
+statsmodels 
+
+# Backtesting 
+backtrader 
+
+# Reinforcement Learning 
+torch 
+
+
